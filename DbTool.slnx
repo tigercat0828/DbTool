@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="DbTool.Shared/DbTool.Shared.csproj" />
   <Project Path="DbTool.Winform/DbTool.Winform.csproj" />
 </Solution>
